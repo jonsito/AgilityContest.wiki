@@ -1,0 +1,87 @@
+== Equipo Recomendado: ==
+* PC con procesador i3 o superior
+* Al menos 2Gb de Memoria
+* 2Gb libres en disco duro o pendrive
+* Sistemas Operativos: 
+** Linux: Ubuntu 14.04 / Fedora 20 o superior
+** Windows: Windows 7 o superior
+** Mac: Mac OS X v10.8 "Mountain Lion" o superior
+
+== Instrucciones para instalar en un pen-drive bajo Windows XAMPP ==
+
+=== Descarga e instalación del software ===
+* Preparar un pendrive de al menos 2Gb. ( recomendable 4Gb )
+* Insertar el pendrive, y comprobar que esta formateado (FAT32)
+* Descargar la versión .zip de portable-xampp y descomprimirla en el directorio raíz del pen-drive
+http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.3/xampp-portable-win32-5.6.3-0-VC11.zip/download
+* Descargar desde github la última version de AgilityContest en formato .zip
+https://github.com/jonsito/AgilityContest/archive/master.zip
+* Descomprimir el fichero .zip en el directorio raiz del pendrive (F:\)
+
+=== Instalacion y configuración ===
+* Asumimos que el pendrive se asigna al disco F: En caso negativo, substituir esta letra por la correcta en el resto de las instrucciones
+* Copiar el fichero F:\AgilityContest-master\agility\extras\xampp_httpd.conf
+al directorio F:\xampp\apache\conf\extra\xampp_httpd.conf.
+* Editar el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero la linea:
+Include 'conf/extra/xampp_httpd.conf'
+* Arrancar el panel de control de xampp (ejecutar F:\xampp\xampp-control.exe)
+* Verificar que los servicios "Apache" y "MySQL" estan correctamente arrancados
+* Desde el menú de portableapps abrir una shell e invocar el interprete de mysql
+para instalar la base de datos y los usuarios de la aplicacion
+
+ F:\xampp\mysql\bin\mysql.exe -u root
+ mysql> drop database if exists agility;
+ mysql> create database agility;
+ mysql> use agility;
+ mysql> source F:\AgilityContest-master\extras\agility.sql
+ mysql> source F:\AgilityContest-master\extras\users.sql
+ mysql> quit
+
+* Abrir la página "http://localhost/agility" desde el navegador para comprobar que todo funciona
+
+=== Uso diario en Windows ===
+* Insertar el pendrive
+* Arrancar F:\xampp\xampp-control.exe
+* Comprobar que Apache y MySQL estan arrancados y funcionando
+* Abrir el navegador en la pagina https://localhost/agility
+
+== Instrucciones para instalar AgilityContest en un sistema Linux ==
+
+=== Requerimientos. Descarga y preparación del software ===
+* Tener instalados y funcionando
+** phpmyAdmin
+** apache >=2.4
+** MySQL >=5.5
+** mod_phpmysqlnd (modulo php_mysql con driver nativo)
+* Escoger un directorio ${BASE} de instalacion
+* Descargar desde github la última version de AgilityContest en formato .zip
+* Descomprimir el fichero .zip en el directorio ${BASE}
+
+=== Instalacion y configuración (ficheros) ===
+* Copiar el fichero ${BASE}/agility/extras/linux_httpd.conf a /etc/httpd/conf.d/agility.conf
+* Editar el fichero ajustando los campos Alias y Directory
+* Reiniciar apache y comprobar que se accede a la pagina principal
+* En sistemas Fedora, y dependiendo de si se instala en un directorio bajo home, puede ser necesario ajustar SELinux
+
+ root# setsebool -P httpd_enable_homedirs on
+ root# setsebool -P httpd_read_user_content on
+ root# chcon -Rv --type=httpd_user_rw_content_t ${BASE}/agility/images/logos
+ root# chcon -Rv --type=httpd_user_rw_content_t ${BASE}/logs
+ root# chcon -v --type=httpd_user_rw_content_t ${BASE}/agility/server/auth/config.ini
+
+=== Instalacion y configuracion (base de datos) ===
+* Ejecutar el interprete de comandos de mysql
+
+ root# mysql -u root
+ mysql> drop database if exists agility;
+ mysql> create database agility;
+ mysql> use agility;
+ mysql> source ${BASE}/agility/extras/agility.sql
+ mysql> source i${BASE}/agility/extras/users.sql
+ mysql> quit
+
+* Abrir la página "http://localhost/agility" desde el navegador para comprobar que todo funciona
+
+=== Uso diario en Linux ===
+* Asegurarse que tanto Apache como el servidor mysql están en ejecución
+* Abrir la página "http://localhost/agility" desde el navegador para comprobar que todo funciona
