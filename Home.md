@@ -1,4 +1,9 @@
 # Agility Contest
+* Presentación
+* Instalación
+  * Entorno Linux
+  * Sistemas Windows
+* Conceptos básicos
 
 Una aplicación web para organizar, registrar y mostrar resultados de competiciones de Agility
 
