@@ -1,13 +1,19 @@
-# Agility Contest
-* Presentación
-* Instalación
-  * Entorno Linux
-  * Sistemas Windows
-* Conceptos básicos
+== Agility Contest==
 
-Una aplicación web para organizar, registrar y mostrar resultados de competiciones de Agility
+AgilityContest es una aplicación web para organizar, registrar y mostrar resultados de competiciones de Agility
 
-Características:
+=== Copyright. Licencia ===
+Agility Contest es Copyright 2013-2015 de Juan Antonio Martinez ( juansgaviota at gmail dot com ) Inscrito en el Registro Territorial de la Propiedad Intelectual de Madrid. Exp: 09-RTPI-09439.4/2014
+
+AgilityContest Logo is based on an original work from Britta Schweikl at http://www.hundestempel.de/ and included in this program with her permission
+
+This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License along with this program; if not, write to the Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
+
+=== Características ===
 
 * Funciona en Linux, Windows y Mac
 * Ejecutable desde cualquier navegador que soporte HTML5
@@ -20,11 +26,11 @@ Características:
 * Presentación de resultados en línea (usando tablet del asistente de pista)
 * Registro de eventos en impresora matricial para posterior supervisión por parte del juez*
 * Gestion de VideoMarcadores en tiempo real (requiere wifi/ethernet)
- * Inscripciones
- * Orden de salida
- * Llamada a pista
- * Resultados parciales en tiempo real
- * OnScreenDisplay Live-Stream
+** Inscripciones
+** Orden de salida
+** Llamada a pista
+** Resultados parciales en tiempo real
+** OnScreenDisplay Live-Stream
 * Acceso invitado desde tablets o teléfonos móviles (requiere wifi)
 * Crono manual desde el tablet del asistente.
 * Soporte de cronometro electrónico automático* (requiere hardware adicional)
@@ -39,3 +45,8 @@ Enteramente desarrollada con licencia de Software Libre (GPL): puedes usar, copi
 (*) Pendiente de desarrollo
 
 Espero que os guste
+=== Instalación y puesta en marcha ===
+[ https://github.com/jonsito/AgilityContest/wiki/Instalacion Manual de instalacion ]
+
+=== Conceptos. Primeros pasos ===
+[ https://github.com/jonsito/AgilityContest/wiki/Primer Primeros pasos ]
