@@ -7,6 +7,12 @@
 ** Windows: Windows 7 o superior
 ** Mac: Mac OS X v10.8 "Mountain Lion" o superior
 
+== Consideraciones sobre el firewall, seguridad y uso de protocolo HTTPS ==
+
+Si bien AgilityContest está pensado tanto para su uso con protocolo HTTP como HTTPS, por motivos de seguridad todo el proceso de envio de contraseñas se realiza con protocolo ajax y jsonp sobre HTTPS. Esto puede ocasionar algunos problemas en sistemas windows con una configuración de firewall excesivamente restrictiva. Por ello se recomienda desactivar el firewall de windows asociado a la red doméstica, o al menos permitir el acceso a los puertos 80 y 443
+
+Para que el proceso de autenticación funcione correctamente es preciso que el navegador reconozca el certificado que el servidor apache provee por defecto. Para ello será preciso AL MENOS UNA VEZ acceder a la página en modo seguro en la dirección https://localhost/agility e instruir al navegador para que acepte de forma permanente el certificado
+
 == Instrucciones para instalar en un pen-drive bajo Windows XAMPP ==
 
 === Descarga e instalación del software ===
