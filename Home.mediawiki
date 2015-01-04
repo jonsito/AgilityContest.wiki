@@ -37,7 +37,7 @@ You should have received a copy of the GNU General Public License along with thi
 * Sobreimpresión de datos en pantalla (OnScreenDisplay) en tiempo real para LiveStream (requiere webcam o servidor de streaming)
 * Impresión de etiquetas (174x17mm normalizadas para cintas VHS), resultados, ordenes de salida, inscripciones, clasificaciones, podios...
 * Generación de informes para el juez en formato Excel, para su posterior importación en la federación
-* Soporte preliminar para federaciones distintas de RSCE/FCI y pruebas selectivas*
+* Soporte para pruebas RSCE/FCI y pruebas RFEC. Cálculo de puntos en pruebas selectivas*
 * Internacionalización (actualmente castellano e inglés)*
 
 Enteramente desarrollada con licencia de Software Libre (GPL): puedes usar, copiar, modificar y redistribuir... pero no puedes cambiar ni una coma del copyright ni de la licencia
