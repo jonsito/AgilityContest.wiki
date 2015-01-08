@@ -18,12 +18,12 @@ Para que el proceso de autenticación funcione correctamente es preciso que el n
 === Descarga e instalación del software ===
 * Preparar un pendrive de al menos 2Gb. ( recomendable 4Gb )
 * Insertar el pendrive, y comprobar que esta formateado (FAT32)
-* Para aquellos que no tengan instalado xampp en el equipo: 
- Descargar la versión .zip de portable-xampp y descomprimirla en el directorio raíz del pen-drive
+* (Para aquellos que no tengan instalado xampp en el equipo) Descargar la versión .zip de portable-xampp y descomprimirla en el directorio raíz del pen-drive
 
 http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.3/xampp-portable-win32-5.6.3-0-VC11.zip/download
 
 * Descargar desde github la última version de AgilityContest en formato .zip
+
 https://github.com/jonsito/AgilityContest/archive/master.zip
 * Descomprimir el fichero .zip en el directorio raiz del pendrive
 
@@ -31,7 +31,8 @@ https://github.com/jonsito/AgilityContest/archive/master.zip
 * Asumimos que el pendrive se asigna al disco F: En caso negativo, substituir esta letra por la correcta en el resto de las instrucciones
 * Copiar el fichero ''F:\AgilityContest-master\agility\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''.
 * Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero la linea:
-Include 'conf/extra/xampp_httpd.conf'. Guardar el fichero en modo texto
+ Include 'conf/extra/xampp_httpd.conf'.
+Guardar el fichero en modo texto
 * Arrancar el panel de control de xampp (ejecutar F:\xampp\xampp-control.exe)
 * Verificar que los servicios "Apache" y "MySQL" estan correctamente arrancados
 * Desde el menú de inicio abrir un terminal (ejecutar cmd.exe) e invocar el interprete de mysql
