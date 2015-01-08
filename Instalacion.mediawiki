@@ -55,7 +55,7 @@ la última versión de AgilityContest desde Github y reemplazar la carpeta que c
 Las únicas operaciones a realizar son:
 
 * comprobar -y en su caso actualizar- el fichero ''c:\xampp\apache\conf\extra\xampp_httpd.conf''
-* En el caso de que la estructurade la base de datos cambie, regenerar la base de datos siguiendo el procedimiento indicado para la instalación desde pen-drive
+* En el caso de que la estructurade la base de datos haya cambiado (consultar el fichero ''Changelog''), regenerar la base de datos siguiendo el procedimiento indicado para la instalación desde pen-drive
 
 == Uso diario en Windows ==
 * En el caso de instalación en disco USB
