@@ -1,4 +1,26 @@
 == Conceptos básicos ==
+=== Visión General de la aplicacion ===
+
+Agility Contest es una aplicación Web, basada en un entorno cliente-servidor. Para iniciarla, deberemos asegurarnos de que el servidor está arrancado y funcionando ( Ver [ https://github.com/jonsito/AgilityContest/wiki/Instalacion Instalación] ) y desde un navegador compatible con HTML5,JavaScript y CSS3 (Firefox, Chrome, Internet Explorer 9) indicar la página principal:
+https://localhost/agility
+
+Aparecerá la ventana principal y un cuadro de diálogo que indica usuario y contraseña. De no introducir dichos datos, se iniciará la sesión como invitado ( Se puede consultar, pero no hacer modificaciones )
+
+La ventana dispone de un menú con diveros apartados:
+* Gestión de la base de datos: Perros, Guías, Clubes, Jueces
+* Gestión de pruebas: Creación, Inscripciones, Desarrollo de la prueba
+* Visualización de resultados
+* Administración ( Gestión de usuarios, sesiones, configuración y herramientas )
+* Ayuda en línea, y notas de Copyright
+
+''' IMPORTANTE: '''
+La primera vez que se accede a la aplicación hay que cambiar las contraseñas de los usuarios pre-definidos.
+Existen cuatro usuarios en una instalación nueva:
+* "admin", con control completo sobre la aplicación y que además puede modificar la configuración y los datos de otros usuarios
+* "operator", que puede operar sobre la base de dato, crear pruebas y realizar inscripciones
+* "assistant", que solo puede introducir datos en las pruebas pre-definidas
+* "guest" (sin contraseña) que solo puede realizar consultas
+Para cada usuario, la contraseña pre-definida coincide con el nombre del usuario. Para cambiarla, deberemos iniciar sesión como usuario "admin" y abrir la pestaña "usuarios" del menú "administración"
 
 === Definiciones ===
 
@@ -25,16 +47,4 @@
 :* General: el usuario maneja la aplicación principal desde la consola.
 :* Asociada: El usuario inicia la sesión en un entorno pre-definido (normalmente cada uno de los rings) que define específicamente una Prueba/Jornada/Ronda/Manga y toma bajo su control los videomarcadores asociados
 
-=== Visión General de la aplicacion ===
 
-Agility Contest es una aplicación Web, basada en un entorno cliente-servidor. Para iniciarla, deberemos asegurarnos de que el servidor está arrancado y funcionando ( Ver [ https://github.com/jonsito/AgilityContest/wiki/Instalacion Instalación] ) y desde un navegador compatible con HTML5,JavaScript y CSS3 (Firefox, Chrome, Internet Explorer 9) indicar la página principal:
-https://localhost/agility
-
-Aparecerá la ventana principal y un cuadro de diálogo que indica usuario y contraseña. De no introducir dichos datos, se iniciará la sesión como invitado ( Se puede consultar, pero no hacer modificaciones )
-
-La ventana dispone de un menú con diveros apartados:
-* Gestión de la base de datos: Perros, Guías, Clubes, Jueces
-* Gestión de pruebas: Creación, Inscripciones, Desarrollo de la prueba
-* Visualización de resultados
-* Administración ( Gestión de usuarios, sesiones, configuración y herramientas )
-* Ayuda en línea, y notas de Copyright
