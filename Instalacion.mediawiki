@@ -23,8 +23,8 @@ Para que el proceso de autenticación funcione correctamente es preciso que el n
 http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.3/xampp-portable-win32-5.6.3-0-VC11.zip/download
 
 * Descargar desde github la última version de AgilityContest en formato .zip
-
 https://github.com/jonsito/AgilityContest/archive/master.zip
+
 * Descomprimir el fichero .zip en el directorio raiz del pendrive
 
 === Instalacion y configuración ===
@@ -48,11 +48,25 @@ para instalar la base de datos y los usuarios de la aplicacion
 
 * Abrir la página "https://localhost/agility" desde el navegador para comprobar que todo funciona. Pulsar en el navegador la opción de "Aceptar el certificado de forma permanente"
 
-=== Uso diario en Windows ===
-* Insertar el pendrive
-* Arrancar F:\xampp\xampp-control.exe
-* Comprobar que Apache y MySQL estan arrancados y funcionando
-* Abrir el navegador en la pagina https://localhost/agility
+== Instrucciones para usuarios con Windows XAMPP pre-instalado en disco duro ==
+
+En este caso no es preciso descargar ni instalar xampp, basta simplemente con descargar
+la última versión de AgilityContest desde Github y reemplazar la carpeta que contiene la versión anterior.
+Las únicas operaciones a realizar son:
+
+* comprobar -y en su caso actualizar- el fichero ''c:\xampp\apache\conf\extra\xampp_httpd.conf''
+* En el caso de que la estructurade la base de datos cambie, regenerar la base de datos siguiendo el procedimiento indicado para la instalación desde pen-drive
+
+== Uso diario en Windows ==
+* En el caso de instalación en disco USB
+** Insertar el pendrive
+** Arrancar F:\xampp\xampp-control.exe
+** Activar apache y mysql desde el panel de control de xampp
+** Abrir el navegador en la pagina https://localhost/agility
+
+* En el caso de instalación en disco duro
+** comprobar que xampp esta ejecutándose y tiene activados apache y mysql
+** Abrir el navegador en la pagina https://localhost/agility
 
 == Instrucciones para instalar AgilityContest en un sistema Linux ==
 
@@ -91,6 +105,6 @@ para instalar la base de datos y los usuarios de la aplicacion
 
 * Abrir la página "https://localhost/agility" desde el navegador para comprobar que todo funciona. Pulsar en el navegador la opción de "Aceptar el certificado de forma permanente"
 
-=== Uso diario en Linux ===
+== Uso diario en Linux ==
 * Asegurarse que tanto Apache como el servidor mysql están en ejecución
 * Abrir la página "http://localhost/agility" desde el navegador.
