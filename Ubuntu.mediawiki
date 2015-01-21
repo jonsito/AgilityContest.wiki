@@ -96,7 +96,7 @@ Alias /agility /var/www/html/AgilityContest-master/agility
 
 &lt;Directory /var/www/html/AgilityContest-master/agility&gt;
 	Options FollowSymLinks Includes ExecCGI
-</poem></blockqoute>
+</poem></blockquote>
 
  root# a2enconf AgilityContest.conf
 
