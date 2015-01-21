@@ -57,7 +57,7 @@ SSLCertificateKeyFile /etc/apache2/ssl/server.key
 * Activar SSL y desactivar TLS
  root# a2enmod ssl
  root# a2dismod gnutls
- root# 2ensite default-ssl
+ root# a2ensite default-ssl
 
 * Editar mysql.cnf para compatibilidad de base de datos con Windows
  root# vi /etc/mysql/my.cnf
