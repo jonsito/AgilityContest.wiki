@@ -113,4 +113,4 @@ Las únicas operaciones a realizar son:
 
 Los equipos con Ubuntu traen de serie un apache y un mysql con características "especiales" de segurida, que hace mucho más complicada su instalación. A continuación se describe una sesión de consola con el procedimiento completo para instalar AgilityContest en un sistema Ubuntu-Gnome recién instalado y actualizado:
 
-[ Instalación en ubuntu 14.04 | Ubuntu ]
+[ https://github.com/jonsito/AgilityContest/wiki/Ubuntu Instalacion en Ubuntu 14.04 ]
