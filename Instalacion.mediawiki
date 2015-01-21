@@ -29,7 +29,7 @@ https://github.com/jonsito/AgilityContest/archive/master.zip
 
 === Instalacion y configuración ===
 * Asumimos que el pendrive se asigna al disco F: En caso negativo, substituir esta letra por la correcta en el resto de las instrucciones
-* Copiar el fichero ''F:\AgilityContest-master\agility\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''.
+* Copiar el fichero ''F:\AgilityContest-master\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''.
 * Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero la linea:
  Include 'conf/extra/xampp_httpd.conf'.
 Guardar el fichero en modo texto
@@ -78,10 +78,13 @@ Las únicas operaciones a realizar son:
 ** mod_phpmysqlnd (modulo php_mysql con driver nativo)
 * Escoger un directorio ${BASE} de instalacion
 * Descargar desde github la última version de AgilityContest en formato .zip
-* Descomprimir el fichero .zip en el directorio ${BASE}
+* Escoger un directorio de instalación, al que denominaremos ${BASE}. Se recomiendan dos ubicaciones:
+** ''/var/www/html/AgilityContest-master'' si se instala ( como root ) en una carpeta del sistema
+** ''/home/${USER}/public_html/AgilityContest-master'' si se instala en un directorio de usuario
+* Descomprimir el fichero .zip en el directorio ${BASE} 
 
 === Instalacion y configuración (ficheros) ===
-* Copiar el fichero ${BASE}/agility/extras/linux_httpd.conf a /etc/httpd/conf.d/agility.conf
+* Copiar el fichero ${BASE}/extras/linux_httpd.conf a /etc/httpd/conf.d/agility.conf
 * Editar el fichero ajustando los campos Alias y Directory
 * Reiniciar apache y comprobar que se accede a la pagina principal
 * En sistemas Fedora, y dependiendo de si se instala en un directorio bajo home, puede ser necesario ajustar SELinux
