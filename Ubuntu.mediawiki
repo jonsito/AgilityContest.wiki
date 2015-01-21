@@ -1,3 +1,7 @@
+== Instalación en Ubuntu 14.04 ==
+
+Procedimiento para instalar AgilityContest, a partir de una distribución Linux Ubuntu-Gnome 14.04 recien instalada y actualizada
+
 * Iniciar sesion en un terminal como usuario "root"
  bash$ sudo bash
 
