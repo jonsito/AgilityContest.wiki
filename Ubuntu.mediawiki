@@ -103,7 +103,7 @@ Alias /agility /var/www/html/AgilityContest-master/agility
 * Reiniciar apache y terminar la sesion root
  root# service apache2 reload
  root# exit
- 
+
 * Comprobar que se accede a la pagina web
  bash$ firefox https://localhost/agility
 (Aceptar certificado de forma permantente)
