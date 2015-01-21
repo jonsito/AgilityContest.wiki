@@ -108,3 +108,9 @@ Las únicas operaciones a realizar son:
 == Uso diario en Linux ==
 * Asegurarse que tanto Apache como el servidor mysql están en ejecución
 * Abrir la página "http://localhost/agility" desde el navegador.
+
+== Instrucciones específicas para sistemas Ubuntu ==
+
+Los equipos con Ubuntu traen de serie un apache y un mysql con características "especiales" de segurida, que hace mucho más complicada su instalación. A continuación se describe una sesión de consola con el procedimiento completo para instalar AgilityContest en un sistema Ubuntu-Gnome recién instalado y actualizado:
+
+[ Instalación en ubuntu 14.04 | Ubuntu ]
