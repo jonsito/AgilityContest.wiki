@@ -54,6 +54,7 @@ SSLCertificateFile /etc/apache2/ssl/server.crt
 SSLCertificateKeyFile /etc/apache2/ssl/server.key
 </poem></blockquote>
 
+* Activar SSL y desactivar TLS
  root# a2enmod ssl
  root# a2dismod gnutls
  root# 2ensite default-ssl
@@ -69,7 +70,7 @@ lower_case_table_names = 1
 </poem></blockquote>
 
 * Desactivar apparmor
- root#service apparmor stop
+ root# service apparmor stop
  root# update-rc.d -f apparmor remove
  root# apt-get remove apparmor apparmor-utils
 
