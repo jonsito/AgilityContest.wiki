@@ -102,8 +102,8 @@ Las únicas operaciones a realizar son:
  mysql> drop database if exists agility;
  mysql> create database agility;
  mysql> use agility;
- mysql> source ${BASE}/agility/extras/agility.sql
- mysql> source i${BASE}/agility/extras/users.sql
+ mysql> source ${BASE}/extras/agility.sql
+ mysql> source i${BASE}/extras/users.sql
  mysql> quit
 
 * Abrir la página "https://localhost/agility" desde el navegador para comprobar que todo funciona. Pulsar en el navegador la opción de "Aceptar el certificado de forma permanente"
