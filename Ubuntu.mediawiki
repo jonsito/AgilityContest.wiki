@@ -93,7 +93,7 @@ lower_case_table_names = 1
 
 Alias /agility /var/www/html/AgilityContest-master/agility
 
-<Directory /var/www/html/AgilityContest-master/agility>
+&lt;Directory /var/www/html/AgilityContest-master/agility&gt;
 	Options FollowSymLinks Includes ExecCGI
 </poem></blockqoute>
 
