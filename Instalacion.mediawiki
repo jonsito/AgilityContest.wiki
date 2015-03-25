@@ -33,6 +33,8 @@ https://github.com/jonsito/AgilityContest/archive/master.zip
 * Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero la linea:
  Include 'conf/extra/xampp_httpd.conf'.
 Guardar el fichero en modo texto
+* Editar con "WordPad" el fichero F:\xampp\php\php.ini, y descomentar (quitar el ';' inicial) la entrada que pone: ';extension=php_openssl.dll'
+Guardar igualmente el fichero en modo texto
 * Arrancar el panel de control de xampp (ejecutar F:\xampp\xampp-control.exe)
 * Verificar que los servicios "Apache" y "MySQL" estan correctamente arrancados
 * Desde el menú de inicio abrir un terminal (ejecutar cmd.exe) e invocar el interprete de mysql
