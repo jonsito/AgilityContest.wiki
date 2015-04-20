@@ -32,9 +32,9 @@ https://github.com/jonsito/AgilityContest/archive/master.zip
 * Copiar el fichero ''F:\AgilityContest-master\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''.
 * Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero las líneas:
 <pre>
- &lt;IfModule mpm_winnt_module&gt;
+  <IfModule mpm_winnt_module>
     ThreadStackSize 8388608
- &lt;/IfModule&gt;
+  </IfModule>
  Include 'conf/extra/xampp_httpd.conf'
 </pre>
 Guardar el fichero en modo texto
