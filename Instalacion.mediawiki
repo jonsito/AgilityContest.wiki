@@ -30,17 +30,24 @@ https://github.com/jonsito/AgilityContest/archive/master.zip
 === Instalacion y configuración ===
 * Asumimos que el pendrive se asigna al disco F: En caso negativo, substituir esta letra por la correcta en el resto de las instrucciones
 * Copiar el fichero ''F:\AgilityContest-master\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''.
-* Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero la linea:
- Include 'conf/extra/xampp_httpd.conf'.
+* Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero las líneas:
+<pre>
+ &lt;IfModule mpm_winnt_module&gt;
+    ThreadStackSize 8388608
+ &lt;/IfModule&gt;
+ Include 'conf/extra/xampp_httpd.conf'
+</pre>
 Guardar el fichero en modo texto
-* Editar con "WordPad" el fichero F:\xampp\php\php.ini, y descomentar (quitar el ';' inicial) la entrada que pone: 
+* Editar con "WordPad" el fichero F:\xampp\php\php.ini, y descomentar (quitar el ';' inicial) la entrada que pone:
+<pre> 
  extension=php_openssl.dll
+</pre>
 Guardar igualmente el fichero en modo texto
 * Arrancar el panel de control de xampp (ejecutar F:\xampp\xampp-control.exe)
 * Verificar que los servicios "Apache" y "MySQL" estan correctamente arrancados
 * Desde el menú de inicio abrir un terminal (ejecutar cmd.exe) e invocar el interprete de mysql
 para instalar la base de datos y los usuarios de la aplicacion
-
+<pre>
  F:\xampp\mysql\bin\mysql.exe -u root
  mysql> drop database if exists agility;
  mysql> create database agility;
@@ -48,7 +55,7 @@ para instalar la base de datos y los usuarios de la aplicacion
  mysql> source F:\AgilityContest-master\extras\agility.sql
  mysql> source F:\AgilityContest-master\extras\users.sql
  mysql> quit
-
+</pre>
 * Abrir la página "https://localhost/agility" desde el navegador para comprobar que todo funciona. Pulsar en el navegador la opción de "Aceptar el certificado de forma permanente"
 
 == Instrucciones para usuarios con Windows XAMPP pre-instalado en disco duro ==
