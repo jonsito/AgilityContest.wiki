@@ -23,23 +23,25 @@ Para que el proceso de autenticación funcione correctamente es preciso que el n
 http://sourceforge.net/projects/xampp/files/XAMPP%20Windows/5.6.3/xampp-portable-win32-5.6.3-0-VC11.zip/download
 
 * Descargar desde github la última version de AgilityContest en formato .zip
-** Ultima version estable: https://github.com/jonsito/AgilityContest/archive/1.2.2.zip
-** Ultima versión de desarrollo https://github.com/jonsito/AgilityContest/archive/master.zip
+
+* * Ultima version estable: https://github.com/jonsito/AgilityContest/archive/1.2.2.zip
+
+* * Ultima versión de desarrollo https://github.com/jonsito/AgilityContest/archive/master.zip
 
 * Descomprimir el fichero .zip en el directorio raiz del pendrive. Obtendremos una carpeta "AgilityContest-1.2.2" o bien, en el caso de descargar la versión de desarrollo "AgilityContest-master"
 
 === Instalacion y configuración ===
 * Asumimos que el pendrive se asigna al disco F: En caso negativo, substituir esta letra por la correcta en el resto de las instrucciones
-* Copiar el fichero ''F:\AgilityContest-<version>\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''. (cambiar <version> por "1.2.2" o "master" )
+* Copiar el fichero ''F:\AgilityContest-&lt;version&gt;\extras\xampp_httpd.conf'' al fichero ''F:\xampp\apache\conf\extra\xampp_httpd.conf''. (cambiar &lt;version&gt; por "1.2.2" o "master" )
 * Editar con "wordpad" el fichero F:\xampp\apache\conf\httpd.conf y añadir al final del fichero las líneas:
 <pre>
-  <IfModule mpm_winnt_module>
+  &lt;IfModule mpm_winnt_module&gt;
     ThreadStackSize 8388608
-  </IfModule>
+  &lt;/IfModule&gt;
  Include 'conf/extra/xampp_httpd.conf'
 </pre>
 Guardar el fichero en modo texto
-* Editar con "wordpad" el fichero F:\xampp\apache\conf\extras\xampp_httpd.conf y ajustar el nombre "AgilityContest-master" a la versión que hayamos descargado. ( cambiar "master" por "1.2.2" )
+* Editar con "wordpad" el fichero F:\xampp\apache\conf\extras\xampp_httpd.conf y ajustar el nombre "AgilityContest-master" a la versión que hayamos descargado. ( cambiar en caso necesario "master" por "1.2.2" )
 * Editar con "WordPad" el fichero F:\xampp\php\php.ini, y descomentar (quitar el ';' inicial) la entrada que pone:
 <pre> 
  extension=php_openssl.dll
@@ -48,14 +50,14 @@ Guardar igualmente el fichero en modo texto
 * Arrancar el panel de control de xampp (ejecutar F:\xampp\xampp-control.exe)
 * Verificar que los servicios "Apache" y "MySQL" estan correctamente arrancados
 * Desde el menú de inicio abrir un terminal (ejecutar cmd.exe) e invocar el interprete de mysql
-para instalar la base de datos y los usuarios de la aplicacion. Substituír <version> por "master" o "1.2.2" según sea la versión que hayamos descargado
+para instalar la base de datos y los usuarios de la aplicacion. Substituír &lt;version&gt; por "master" o "1.2.2" según sea la versión que hayamos descargado
 <pre>
  F:\xampp\mysql\bin\mysql.exe -u root
  mysql> drop database if exists agility;
  mysql> create database agility;
  mysql> use agility;
- mysql> source F:\AgilityContest-<version>\extras\agility.sql
- mysql> source F:\AgilityContest-<version>\extras\users.sql
+ mysql> source F:\AgilityContest-&lt;version&gt;\extras\agility.sql
+ mysql> source F:\AgilityContest-&lt;version&gt;\extras\users.sql
  mysql> quit
 </pre>
 * Abrir la página "https://localhost/agility" desde el navegador para comprobar que todo funciona. Pulsar en el navegador la opción de "Aceptar el certificado de forma permanente"
@@ -100,16 +102,16 @@ Las únicas operaciones a realizar son:
 * Editar el fichero ajustando los campos Alias y Directory
 * Reiniciar apache y comprobar que se accede a la pagina principal
 * En sistemas Fedora, y dependiendo de si se instala en un directorio bajo home, puede ser necesario ajustar SELinux
-
+<pre>
  root# setsebool -P httpd_enable_homedirs on
  root# setsebool -P httpd_read_user_content on
  root# chcon -Rv --type=httpd_user_rw_content_t ${BASE}/agility/images/logos
  root# chcon -Rv --type=httpd_user_rw_content_t ${BASE}/logs
  root# chcon -v --type=httpd_user_rw_content_t ${BASE}/agility/server/auth/config.ini
-
+</pre>
 === Instalacion y configuracion (base de datos) ===
 * Ejecutar el interprete de comandos de mysql
-
+<pre>
  root# mysql -u root
  mysql> drop database if exists agility;
  mysql> create database agility;
@@ -117,7 +119,7 @@ Las únicas operaciones a realizar son:
  mysql> source ${BASE}/extras/agility.sql
  mysql> source i${BASE}/extras/users.sql
  mysql> quit
-
+</pre>
 * Abrir la página "https://localhost/agility" desde el navegador para comprobar que todo funciona. Pulsar en el navegador la opción de "Aceptar el certificado de forma permanente"
 
 == Uso diario en Linux ==
