@@ -5,8 +5,6 @@ AgilityContest es una aplicación web para organizar, registrar y mostrar result
 === Copyright. Licencia ===
 Agility Contest es Copyright 2013-2015 de Juan Antonio Martinez ( juansgaviota at gmail dot com ) Inscrito en el Registro Territorial de la Propiedad Intelectual de Madrid. Exp: 09-RTPI-09439.4/2014
 
-AgilityContest Logo is based on an original work from Britta Schweikl at http://www.hundestempel.de/ and included in this program with her permission
-
 This program is free software; you can redistribute it and/or modify it under the terms of the GNU General Public License as published by the Free Software Foundation; either version 2 of the License, or (at your option) any later version.
 
 This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
@@ -19,12 +17,12 @@ You should have received a copy of the GNU General Public License along with thi
 * Ejecutable desde cualquier navegador que soporte HTML5
 * Escrita en HTML5/Javascript/CSS3 (cliente) y PHP/MySql (servidor)
 * Soporta múltiples competiciones simultáneas en uno o varios rings
-* Implementa rondas de Agility, Jumping, Equipos* y Rondas K.O. *
+* Implementa rondas de Agility, Jumping, Equipos y Rondas K.O. *
 * Diversos roles de usuarios (invitado, asistente, operador y administrador)
 * Gestión completa e integrada de bases de datos (perros, guias, clubes, jueces, pruebas...)
-* Incluye una base de datos con más de 800 perros, 450 guias, 80 clubes y jueces de la RSCE (razonablemente actualizada
+* Incluye una base de datos con más de 1400 perros, 900 guias, 120 clubes y jueces de varias federaciones (razonablemente actualizada
 * Presentación de resultados en línea (usando tablet del asistente de pista)
-* Registro de eventos en impresora matricial para posterior supervisión por parte del juez*
+* Registro de eventos en impresora matricial para posterior supervisión por parte del juez
 * Gestion de VideoMarcadores en tiempo real (requiere wifi/ethernet)
 ** Inscripciones
 ** Orden de salida
@@ -33,12 +31,12 @@ You should have received a copy of the GNU General Public License along with thi
 ** OnScreenDisplay Live-Stream
 * Acceso invitado desde tablets o teléfonos móviles (requiere wifi)
 * Crono manual desde el tablet del asistente.
-* Soporte de cronometro electrónico automático* (requiere hardware adicional)
+* Soporte de cronometro electrónico automático (requiere hardware adicional)
 * Sobreimpresión de datos en pantalla (OnScreenDisplay) en tiempo real para LiveStream (requiere webcam o servidor de streaming)
 * Impresión de etiquetas (174x17mm normalizadas para cintas VHS), resultados, ordenes de salida, inscripciones, clasificaciones, podios...
 * Generación de informes para el juez en formato Excel, para su posterior importación en la federación
 * Soporte para pruebas RSCE/FCI y pruebas RFEC. 
-* Cálculo de puntos en pruebas selectivas*
+* Cálculo de puntos en pruebas selectivas
 * Internacionalización (actualmente castellano e inglés)*
 
 Enteramente desarrollada con licencia de Software Libre (GPL): puedes usar, copiar, modificar y redistribuir... pero no puedes cambiar ni una coma del copyright ni de la licencia
